@@ -1,0 +1,18 @@
+:root.theme-dark {
+  --bg-color: #000028;
+  --bg-image: url(../images/cover-image-dark.png);
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --title-decor-bg: #ff0070;
+  --title-decor-text: #000028;
+  --section-title-color: #ff0070;
+  --decor-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 0.4);
+  --rec-visibility: visible;
+}
+
+.theme-dark .page {
+  background-color: var(--bg-color);
+  background-image: var(--bg-image);
+}
